@@ -2,6 +2,7 @@
   "name": "test1",
   "version": "1.0.0",
   "dependencies": {
+    "minimist": "1.2.0",
     "lodash": "4.17.15",
     "axios": "0.21.0"
   }
